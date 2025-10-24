@@ -1,0 +1,59 @@
+/*Cor do fundo*/
+body{
+    display: flex;
+    justify-content: center;
+    background: lightgoldenrodyellow;
+    height: 100vh;
+    font-family: Arial , Sans-Serif;
+}
+/*Cor do traço*/
+.calculator{
+    background: khaki;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+
+}
+/*Cor dos botões*/
+button{
+    background: palegoldenrod;
+    height: 60px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    color: black;
+    transition: background 0.2s;
+    border-color: black;
+}
+
+button:hover{
+    background: lightgoldenrodyellow;
+    color: black;
+}
+
+button.zero{
+    grid-column: span 2;
+
+}
+
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,70px);
+    grid-gap: 10px;
+}
+
+#display{
+    width: 93%;
+    height: 40px;
+    font-size: 1.5rem;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-color: black;
+    border-radius: 8px;
+    background: lemonchiffon;
+    color: black;
+}
+
+
